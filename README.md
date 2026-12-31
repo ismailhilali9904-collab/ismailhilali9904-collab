@@ -13,6 +13,8 @@ I’m Ismail Hilali, an electrical engineering student at FST Béni Mellal, Moro
   <img src="./projects-light.svg" width="100%" alt="Illustrations of my camera-based vehicle and lane detection project, controller for ten vehicle lights, and ESP32 wall-following robot">
 </picture>
 
+[**Monocular ADAS**](https://github.com/ismailhilali9904-collab/Monocular-ADAS-Vision) · [Watch the tracking demo](https://github.com/ismailhilali9904-collab/Monocular-ADAS-Vision/blob/main/docs/roadside.gif) · [Explore the test results](https://github.com/ismailhilali9904-collab/Monocular-ADAS-Vision/blob/main/docs/validation.md)
+
 ### Project notes
 
 <details>
@@ -20,7 +22,7 @@ I’m Ismail Hilali, an electrical engineering student at FST Béni Mellal, Moro
 
 I photographed a checkerboard with 30 mm squares and used OpenCV to estimate the camera’s intrinsics and lens distortion. The mean distance between the detected corners and their projected positions was **0.16 pixels**. This measures calibration quality. Vehicle detection and distance estimation need separate tests.
 
-On road footage, I used **YOLOv8** to locate vehicles and the **Hough transform** to identify lane markings.
+I used **YOLO11n** and **ByteTrack** to follow vehicles in an eight-second motorway clip. The silver car marked **ID 06** appears in all 480 frames. For forward-facing footage, I use OpenCV’s **Hough transform** to estimate lane boundaries.
 
 </details>
 
