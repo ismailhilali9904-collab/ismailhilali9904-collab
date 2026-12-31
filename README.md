@@ -1,8 +1,10 @@
 <img src="./ismail.svg" width="100%" alt="Ismail Hilali · Electrical engineering student in embedded systems and automotive software at FST Béni Mellal, Morocco">
 
-I build camera-based driver assistance prototypes and test automotive control logic in Simulink. I’m looking for a **final-year embedded software internship (PFE) starting in February 2027**.
+I’m Ismail Hilali, an electrical engineering student at FST Béni Mellal, Morocco. I build camera-based driver assistance prototypes and test automotive control logic in Simulink.
 
-[Email me](mailto:ismailhilali9904@gmail.com) &nbsp; · &nbsp; [Project notes](#project-notes) &nbsp; · &nbsp; [Tools](#tools)
+**Open to an embedded software internship (PFE) from 1 February 2027.**
+
+[Portfolio](https://github.com/ismailhilali9904-collab/ismailhilali9904-collab/blob/main/PORTFOLIO.md) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/ismail-hilali-b045a330a/) &nbsp; · &nbsp; [Email](mailto:ismailhilali9904@gmail.com) &nbsp; · &nbsp; [Project notes](#project-notes) &nbsp; · &nbsp; [Tools](#tools)
 
 ## Selected projects
 
@@ -53,3 +55,5 @@ For **MRC 9.0 in Rabat**, I programmed an ESP32 to steer a four-motor robot usin
 </picture>
 
 **Industrial automation** · During my internship at OCP Group in Khouribga, I studied a 250 kW agitator drive and simulated its start and stop sequences, including lubrication checks and fault handling.
+
+<a href="https://github.com/ismailhilali9904-collab?tab=overview&amp;from=2026-01-01&amp;to=2026-12-31"><img src="./circuit.svg" width="100%" alt="A circuit-board snake follows my 2026 public contribution dates, May 7 and December 31"></a>
