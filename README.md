@@ -15,6 +15,8 @@ I’m Ismail Hilali, an electrical engineering student at FST Béni Mellal, Moro
 
 [**Monocular ADAS**](https://github.com/ismailhilali9904-collab/Monocular-ADAS-Vision) · [Watch the tracking demo](https://github.com/ismailhilali9904-collab/Monocular-ADAS-Vision/blob/main/docs/roadside.gif) · [Explore the test results](https://github.com/ismailhilali9904-collab/Monocular-ADAS-Vision/blob/main/docs/validation.md)
 
+[**Automotive exterior lighting**](https://github.com/ismailhilali9904-collab/Automotive-Exterior-Lighting) · [View the lamp states](https://github.com/ismailhilali9904-collab/Automotive-Exterior-Lighting/blob/main/results/events.csv) · [Compare MIL and SIL](https://github.com/ismailhilali9904-collab/Automotive-Exterior-Lighting/blob/main/results/comparaison_MIL_SIL.csv)
+
 ### Project notes
 
 <details>
@@ -38,7 +40,7 @@ I modeled the position lights, low beams, high beams and fog lights in **Simulin
 | On | Off | On | Off / On |
 | On | On | On | On / On |
 
-I checked the model with **model-in-the-loop (MIL)** tests, generated C with Embedded Coder and ran a software-in-the-loop (SIL) simulation.
+I compared the Simulink model (MIL) with the generated C running in software-in-the-loop (SIL). Across 40 seconds at 4 ms intervals, **all 100,010 output pairs matched**. The [timing diagram](https://github.com/ismailhilali9904-collab/Automotive-Exterior-Lighting/blob/main/docs/validation.svg) shows the low beams coming back on after 12 seconds with the high beam switch still held.
 
 </details>
 
