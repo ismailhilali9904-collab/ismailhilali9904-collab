@@ -1,16 +1,55 @@
-## Hi there 👋
+<img src="./ismail.svg" width="100%" alt="Ismail Hilali · Electrical engineering student in embedded systems and automotive software at FST Béni Mellal, Morocco">
 
-<!--
-**ismailhilali9904-collab/ismailhilali9904-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build camera-based driver assistance prototypes and test automotive control logic in Simulink. I’m looking for a **final-year embedded software internship (PFE) starting in February 2027**.
 
-Here are some ideas to get you started:
+[Email me](mailto:ismailhilali9904@gmail.com) &nbsp; · &nbsp; [Project notes](#project-notes) &nbsp; · &nbsp; [Tools](#tools)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./projects-dark.svg">
+  <img src="./projects-light.svg" width="100%" alt="Illustrations of my camera-based vehicle and lane detection project, controller for ten vehicle lights, and ESP32 wall-following robot">
+</picture>
+
+### Project notes
+
+<details>
+<summary><b>Monocular ADAS</b> · What does 0.16 px measure?</summary>
+
+I photographed a checkerboard with 30 mm squares and used OpenCV to estimate the camera’s intrinsics and lens distortion. The mean distance between the detected corners and their projected positions was **0.16 pixels**. This measures calibration quality. Vehicle detection and distance estimation need separate tests.
+
+On road footage, I used **YOLOv8** to locate vehicles and the **Hough transform** to identify lane markings.
+
+</details>
+
+<details>
+<summary><b>Vehicle lighting</b> · How I tested ten outputs</summary>
+
+I modeled the position lights, low beams, high beams and fog lights in **Simulink and Stateflow**. One test was to keep a fog light switch on while changing the low beam state.
+
+| Low beams | Front fog switch | Rear fog switch | Expected front / rear fog lights |
+| --- | --- | --- | --- |
+| Off | On | On | Off / Off |
+| On | On | Off | On / Off |
+| On | Off | On | Off / On |
+| On | On | On | On / On |
+
+I checked the model with **model-in-the-loop (MIL)** tests, generated C with Embedded Coder and ran a software-in-the-loop (SIL) simulation.
+
+</details>
+
+<details>
+<summary><b>Wall-following robot</b> · From sensor readings to motor commands</summary>
+
+For **MRC 9.0 in Rabat**, I programmed an ESP32 to steer a four-motor robot using three ultrasonic sensors. The side sensors measure clearance from the walls, while the front sensor detects obstacles. The controller adjusts the left and right motor speeds using PWM.
+
+</details>
+
+## Tools
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./tools-dark.svg">
+  <img src="./tools-light.svg" width="100%" alt="C, C++, Python, MATLAB, Simulink, OpenCV, ESP32 and Raspberry Pi">
+</picture>
+
+**Industrial automation** · During my internship at OCP Group in Khouribga, I studied a 250 kW agitator drive and simulated its start and stop sequences, including lubrication checks and fault handling.
