@@ -4,7 +4,7 @@ I’m Ismail Hilali, an electrical engineering student at FST Béni Mellal, Moro
 
 **Open to an embedded software internship (PFE) from 1 February 2027.**
 
-[Portfolio](https://github.com/ismailhilali9904-collab/ismailhilali9904-collab/blob/main/PORTFOLIO.md) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/ismail-hilali-b045a330a/) &nbsp; · &nbsp; [Email](mailto:ismailhilali9904@gmail.com) &nbsp; · &nbsp; [Project notes](#project-notes) &nbsp; · &nbsp; [Tools](#tools)
+[Portfolio](https://ismail-hilali-seii.ardenthull512.chatgpt.site/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/ismail-hilali-b045a330a/) &nbsp; · &nbsp; [Email](mailto:ismailhilali9904@gmail.com) &nbsp; · &nbsp; [Project notes](#project-notes) &nbsp; · &nbsp; [Tools](#tools)
 
 ## Selected projects
 
